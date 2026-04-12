@@ -19,4 +19,6 @@ if not database_exists(engine.url):
 
 
 from databases.models.users import User
+from databases.models.chats import Chats
+
 Base.metadata.create_all(engine)
